@@ -1,0 +1,14 @@
+﻿services:
+  cloudship:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_VERSION: local
+    container_name: cloudship-cicd-demo
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+    restart: unless-stopped

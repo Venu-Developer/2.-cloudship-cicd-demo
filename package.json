@@ -1,0 +1,14 @@
+﻿{
+  "name": "cloudship-cicd-demo",
+  "version": "1.0.0",
+  "description": "Node.js application for learning AWS CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
