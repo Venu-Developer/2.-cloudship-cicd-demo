@@ -43,6 +43,7 @@ jobs:
       # STAGE 2: VALIDATE CONFIGURATION
       # -----------------------------------------
 
+      
       - name: Validate GitHub configuration
         shell: bash
         run: |
@@ -67,7 +68,7 @@ jobs:
             echo "OK: $variable is configured"
           done
 
-          if [[ "$AWS_ACCOUNT_ID" =~ ^[0-9]{12}$ ]] == false; then
+          if [[ ! "$AWS_ACCOUNT_ID" =~ ^[0-9]{12}$ ]]; then
             echo "ERROR: Invalid AWS_ACCOUNT_ID"
             exit 1
           fi
